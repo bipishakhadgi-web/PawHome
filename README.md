@@ -44,3 +44,4 @@ The main objective of PawHome is to create a simple and accessible platform that
 Project Name: PawHome-Pet Adoption Portal
 Project Type: Web Development Project
 Technologies: HTML, CSS, JavaScript
+

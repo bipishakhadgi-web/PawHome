@@ -69,8 +69,6 @@ function sendMessage() {
 }
 
 
-// Pet Information
-
 let pets = {
     buddy: {
         name: "Buddy",
@@ -162,8 +160,6 @@ let pets = {
 };
 
 
-// Display Selected Pet
-
 let selectedPet = "";
 
 function loadPetDetails() {
@@ -191,8 +187,6 @@ function loadPetDetails() {
 }
 
 
-// Adoption Popup
-
 function openAdoption() {
     document.getElementById("adoptionPopup").style.display = "flex";
 }
@@ -201,8 +195,6 @@ function closeAdoption() {
     document.getElementById("adoptionPopup").style.display = "none";
 }
 
-
-// Confirm Adoption
 
 function confirmAdoption() {
 
@@ -218,14 +210,9 @@ function confirmAdoption() {
 }
 
 
-// Close Success Message
-
 function closeSuccess() {
     document.getElementById("successPopup").style.display = "none";
 }
-
-
-// Load Pet Details When Page Opens
 
 if (document.getElementById("petName")) {
     loadPetDetails();
