@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pet Details - PawHome</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">PawHome</h2>
+
+            <ul>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="logout-btn" onclick="logoutUser()">Logout</button>
+
+        </nav>
+    </header>
+
+
+    <!-- Pet Details Section -->
+    <section class="details-section">
+
+        <button class="back-btn" onclick="history.back()">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to Dashboard
+        </button>
+
+        <div class="details-card">
+
+            <div class="details-image">
+                <img id="petImage" src="" alt="Pet Picture">
+            </div>
+
+            <div class="details-content">
+
+                <h1 id="petName">Pet Name</h1>
+
+                <p id="petDescription">
+                    Meet your new furry friend!
+                </p>
+
+                <h2>Pet Information</h2>
+
+                <div class="pet-information">
+
+                    <p><strong>Breed:</strong> <span id="petBreed"></span></p>
+
+                    <p><strong>Age:</strong> <span id="petAge"></span></p>
+
+                    <p><strong>Gender:</strong> <span id="petGender"></span></p>
+
+                    <p><strong>Health:</strong> <span id="petHealth"></span></p>
+
+                    <p><strong>Status:</strong> <span id="petStatus"></span></p>
+
+                </div>
+
+                <button class="adopt-btn" onclick="openAdoption()">
+                    <i class="fa-solid fa-heart"></i>
+                    Adopt Me
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Adoption Popup -->
+    <div class="adoption-popup" id="adoptionPopup">
+
+        <div class="adoption-box">
+
+            <span class="close-btn" onclick="closeAdoption()">&times;</span>
+
+            <h2>Adoption Request</h2>
+
+            <p>Please enter your contact details.</p>
+
+            <form onsubmit="return confirmAdoption()">
+
+                <input type="tel" id="phoneNumber"
+                placeholder="Enter your phone number" required>
+
+                <textarea id="userAddress"
+                placeholder="Enter your address" required></textarea>
+
+                <button type="submit">Confirm Adoption</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- Success Message -->
+    <div class="success-popup" id="successPopup">
+
+        <div class="success-box">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <h2>Thank You! 💜</h2>
+
+            <p id="successText">
+                Thank you for choosing adoption!
+                We will contact you soon.
+            </p>
+
+            <button onclick="closeSuccess()">Done</button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,733 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+
+.logo {
+    font-size: 28px;
+    color: #72569A;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #443451;
+    font-size: 16px;
+}
+
+.navbar ul li a.active {
+    color: #9275C4;
+}
+
+.navbar ul li a:hover {
+    color: #9275C4;
+}
+
+.logout-btn {
+    background: #9275C4;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #72569A;
+}
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 70px 80px;
+}
+
+.hero-image img {
+    width: 430px;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #443451;
+    line-height: 1.4;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #9275C4;
+}
+
+.hero-content p {
+    font-size: 17px;
+    color: #665A70;
+    margin: 20px 0 30px;
+}
+
+/* Browse Pets Button */
+
+.browse-btn {
+    background-color: #9275C4;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.browse-btn:hover {
+    background-color: #72569A;
+}
+
+/* Login Popup */
+
+.login-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.login-box {
+    background: #fffaff;
+    width: 350px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.login-box h2 {
+    color: #72569A;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: #665A70;
+    font-size: 14px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d8c8eb;
+    border-radius: 10px;
+    outline: none;
+}
+
+.login-box form button {
+    width: 100%;
+    padding: 12px;
+    background: #9275C4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.login-box form button:hover {
+    background: #72569A;
+}
+
+/* Close Button */
+
+.close-btn {
+    position: absolute;
+    right: 18px;
+    top: 10px;
+    font-size: 25px;
+    cursor: pointer;
+    color: #72569A;
+}
+
+/* Register Link */
+
+.register-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #9275C4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Registration Popup */
+
+.register-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 1001;
+}
+
+.register-box {
+    background: #fffaff;
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.register-box h2 {
+    color: #72569A;
+    margin-bottom: 10px;
+}
+
+.register-box p {
+    color: #665A70;
+    font-size: 14px;
+}
+
+.register-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #d8c8eb;
+    border-radius: 10px;
+    outline: none;
+}
+
+.register-box form button {
+    width: 100%;
+    padding: 12px;
+    background: #9275C4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.register-box form button:hover {
+    background: #72569A;
+}
+
+.about-us {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 50px;
+    background: #fffaff;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(90, 60, 120, 0.10);
+}
+
+.about-us h1 {
+    font-size: 38px;
+    color: #443451;
+    margin-bottom: 25px;
+}
+
+.about-us h1 span {
+    color: #9275C4;
+}
+
+.about-us h2 {
+    color: #72569A;
+    margin: 30px 0 15px;
+}
+
+.about-us p {
+    color: #665A70;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.about-paw {
+    margin-top: 30px;
+    color: #9275C4;
+    font-size: 25px;
+}
+
+.about-paw i {
+    margin: 0 10px;
+}
+
+.contact-section {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: #fffaff;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.contact-section h1 {
+    color: #443451;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contact-section h1 span {
+    color: #9275C4;
+}
+
+.contact-section p {
+    color: #665A70;
+    margin-bottom: 20px;
+}
+
+.contact-info {
+    margin: 25px 0;
+}
+
+.contact-info p {
+    color: #72569A;
+}
+
+.contact-info i {
+    margin-right: 10px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #d8c8eb;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+}
+
+.contact-section textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-section button {
+    background: #9275C4;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#successMessage {
+    color: #72569A;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* Dashboard */
+
+.dashboard {
+    padding: 30px 60px 60px;
+}
+
+.dashboard-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.dashboard-heading h1 {
+    font-size: 36px;
+    color: #443451;
+}
+
+.dashboard-heading h1 span {
+    color: #9275C4;
+}
+
+.dashboard-heading p {
+    color: #665A70;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* Pet Cards */
+
+.pet-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.pet-card {
+    background: #fffaff;
+    padding: 15px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(90, 60, 120, 0.10);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.pet-card h3 {
+    color: #72569A;
+    font-size: 21px;
+    margin-top: 12px;
+}
+
+.pet-card p {
+    color: #665A70;
+    font-size: 13px;
+    margin: 8px 0 15px;
+}
+
+.view-btn {
+    display: inline-block;
+    background: #9275C4;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 14px;
+    border: none;
+}
+
+.view-btn:hover {
+    background: #72569A;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 900px) {
+    .pet-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .pet-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard {
+        padding: 25px 20px;
+    }
+}
+
+/* Pet Details Page */
+
+.details-section {
+    padding: 30px 60px 60px;
+}
+
+.back-btn {
+    background: transparent;
+    border: none;
+    color: #72569A;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.details-card {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    max-width: 950px;
+    margin: 20px auto;
+    padding: 30px;
+    background: #fffaff;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(90, 60, 120, 0.10);
+}
+
+.details-image {
+    flex: 1;
+    max-width: 400px;
+    width: 100%;
+}
+
+.details-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.details-content {
+    flex: 1;
+}
+
+.details-content h1 {
+    color: #72569A;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.details-content h2 {
+    color: #72569A;
+    margin: 25px 0 15px;
+}
+
+.details-content p {
+    color: #665A70;
+    line-height: 1.7;
+}
+
+.pet-information p {
+    margin: 12px 0;
+}
+
+.adopt-btn {
+    background: #9275C4;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.adopt-btn:hover {
+    background: #72569A;
+}
+
+
+/* Adoption Popup */
+
+.adoption-popup,
+.success-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.adoption-box,
+.success-box {
+    background: #fffaff;
+    width: 380px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.adoption-box h2,
+.success-box h2 {
+    color: #72569A;
+    margin-bottom: 12px;
+}
+
+.adoption-box p,
+.success-box p {
+    color: #665A70;
+    margin-bottom: 20px;
+}
+
+.adoption-box input,
+.adoption-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #d8c8eb;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+}
+
+.adoption-box textarea {
+    height: 90px;
+    resize: none;
+}
+
+.adoption-box form button,
+.success-box button {
+    width: 100%;
+    padding: 12px;
+    background: #9275C4;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.close-btn {
+    position: absolute;
+    right: 18px;
+    top: 10px;
+    font-size: 25px;
+    cursor: pointer;
+    color: #72569A;
+}
+
+.success-box i {
+    font-size: 40px;
+    color: #9275C4;
+    margin-bottom: 15px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+    .details-section {
+        padding: 25px 20px;
+    }
+
+    .details-card {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .details-image img {
+        height: 250px;
+    }
+
+    .adoption-box,
+    .success-box {
+        width: 90%;
+    }
+}
+
+/* Manage Profile Page */
+
+.profile-section {
+    width: 90%;
+    max-width: 650px;
+    margin: 35px auto 60px;
+    padding: 35px 45px;
+    background: rgba(255, 250, 255, 0.96);
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(80, 55, 100, 0.12);
+}
+
+.profile-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eee5f8;
+    color: #72569A;
+    font-size: 38px;
+}
+
+.profile-heading h1 {
+    color: #443451;
+    margin-bottom: 8px;
+}
+
+.profile-heading p {
+    color: #665A70;
+    font-size: 14px;
+}
+
+.profile-form label {
+    display: block;
+    color: #443451;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 15px 0 7px;
+}
+
+.profile-form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8c8eb;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+.profile-form input:focus {
+    border-color: #9275C4;
+}
+
+.profile-save-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    background: #9275C4;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.profile-save-btn:hover {
+    background: #72569A;
+}
+
+/* Hide scrollbar but allow scrolling */
+
+html {
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+body {
+    overflow-y: hidden;
+}

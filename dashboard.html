@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PawHome</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">PawHome</h2>
+
+            <ul>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="manage-profile.html">Manage Profile</a></li>
+            </ul>
+
+            <button class="logout-btn" onclick="logoutUser()">Logout</button>
+
+        </nav>
+    </header>
+
+
+    <!-- Dashboard Heading -->
+    <section class="dashboard">
+
+        <div class="dashboard-heading">
+            <h1>Find Your New <span>Best Friend!</span></h1>
+            <p>Meet our adorable pets waiting for a loving home.</p>
+        </div>
+
+
+        <!-- Pet Cards -->
+        <div class="pet-container">
+
+            <div class="pet-card">
+                <img src="images\pic1.jpg" alt="Buddy">
+                <h3>Buddy</h3>
+                <p>Golden Retriever | 3 Months</p>
+                <button class="view-btn" onclick="showPet('buddy')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="pet-card">
+                <img src="images\pic2.jpg" alt="Coco">
+                <h3>Coco</h3>
+                <p>Beagle | 4 Months</p>
+                <button class="view-btn" onclick="showPet('coco')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="pet-card">
+                <img src="images\pic3.jpg" alt="Charlie">
+                <h3>Charlie</h3>
+                <p>Pomeranian | 3 Months</p>
+                <button class="view-btn" onclick="showPet('charlie')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="pet-card">
+                <img src="images\pic4.jpg" alt="Max">
+                <h3>Max</h3>
+                <p>Labrador | 5 Months</p>
+                <button class="view-btn" onclick="showPet('max')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="pet-card">
+                <img src="images\pic5.jpg" alt="Milo">
+                <h3>Milo</h3>
+                <p>Persian Cat | 2 Months</p>
+                <button class="view-btn" onclick="showPet('milo')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="pet-card">
+                <img src="images\pic6.jpg" alt="luna">
+                <h3>luna</h3>
+                <p>Domestic Cat | 3 Months</p>
+                <button class="view-btn" onclick="showPet('luna')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="pet-card">
+                <img src="images\pic7.jpg" alt="Snowy">
+                <h3>Snowy</h3>
+                <p>Holland Lop Rabbit | 2 Months</p>
+                <button class="view-btn" onclick="showPet('snowy')">
+                    View Details
+                </button>
+            </div>
+
+            <div class="pet-card">
+                <img src="images\pic8.jpg" alt="Kiwi">
+                <h3>Kiwi</h3>
+                <p>Budgerigar Parrot | 5 Months</p>
+                <button class="view-btn" onclick="showPet('kiwi')">
+                    View Details
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
